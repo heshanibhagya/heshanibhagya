@@ -1,15 +1,8 @@
 <div align="center">
 
-```
-╔══════════════════════════════════════════════════════════════╗
-║                                                              ║
-║          H E S H A N I   B H A G Y A                        ║
-║          Software Engineering Undergraduate                  ║
-║                                                              ║
-╚══════════════════════════════════════════════════════════════╝
-```
+[![Header](https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=160&text=HESHANI%20BHAGYA&fontColor=00D9FF&fontSize=60&fontAlign=50&fontAlignY=45&desc=%5B%20SOFTWARE%20ENGINEER%20%C2%B7%20BACKEND%20DEV%20%C2%B7%20API%20BUILDER%20%5D&descColor=8b949e&descAlign=50&descAlignY=70&stroke=00D9FF&strokeWidth=1)](https://github.com/heshanibhagya)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Backend+Developer+%F0%9F%9A%80;API+Architect+%F0%9F%94%A7;Database+Enthusiast+%F0%9F%97%84%EF%B8%8F;Lifelong+Learner+%F0%9F%8C%B1)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Backend+Developer+%F0%9F%9A%80;API+Architect+%F0%9F%94%A7;Database+Enthusiast+%F0%9F%97%84%EF%B8%8F;Lifelong+Learner+%F0%9F%8C%B1)](https://git.io/typing-svg)
 
 </div>
 
@@ -93,11 +86,11 @@ const heshani = {
 
 <div align="center">
 
-![Heshani's GitHub Stats](https://github-readme-stats.vercel.app/api?username=heshanibhagya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF)
+![GitHub Stats](https://github-stats-alpha.vercel.app/api?username=heshanibhagya&cc=0D1117&tc=00BFFF&ic=00BFFF&bc=00BFFF)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=heshanibhagya&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=heshanibhagya&theme=github_dark)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=heshanibhagya&theme=tokyonight&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF)
+![GitHub Streak](https://streak-stats.demolab.com?user=heshanibhagya&theme=dark&background=0D1117&border=00BFFF&ring=00BFFF&fire=FF6600&currStreakLabel=00BFFF&sideLabels=00BFFF&dates=AAAAAA)
 
 </div>
 
@@ -118,7 +111,7 @@ const heshani = {
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-heshanibhagya-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/heshanibhagya)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Heshani%20Bhagya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heshani-bhagya-a6b713300/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Heshani%20Bhagya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/heshani-bhagya-a6b713300)
 
 </div>
 
